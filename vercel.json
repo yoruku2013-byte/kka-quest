@@ -1,0 +1,14 @@
+{
+  "framework": null,
+  "rewrites": [
+    {
+      "source": "/",
+      "destination": "/vercel-quiz.html"
+    }
+  ],
+  "functions": {
+    "api/grade.mjs": {
+      "maxDuration": 20
+    }
+  }
+}
